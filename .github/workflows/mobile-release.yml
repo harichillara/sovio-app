@@ -82,7 +82,7 @@ jobs:
       # eas.json — newer patch versions are safe; a major bump would need
       # eas.json edited too.
       - name: Setup EAS CLI
-        uses: expo/expo-github-action@v8
+        uses: expo/expo-github-action@v9
         with:
           eas-version: latest
           token: ${{ secrets.EXPO_TOKEN }}
